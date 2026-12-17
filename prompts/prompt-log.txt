@@ -1,0 +1,122 @@
+PROMPT AND WORK LOG
+All prompts and completed work found in local session history for Fabiano
+Updated: 2026-12-17
+
+SESSION 21d737c9-307b-48ce-ad02-a935ba1eee02
+Workspace: /workspaces/Fabiano
+Date: 2026-12-10
+
+Prompt 1:
+"make the website more proffesional and make it better"
+
+Work completed:
+- Updated mywebsite.html with a cooler, more professional automotive palette.
+- Improved hero contrast and typography.
+- Added modern navigation underline states.
+- Improved vehicle card depth and hover feedback.
+- Improved the search panel and form styling.
+- Added smoother anchor scrolling.
+- Added reduced-motion accessibility support.
+- Refined dark surfaces and visual hierarchy.
+- Validated HTML structure, JavaScript syntax, and patch formatting.
+
+Prompt 2:
+"add new things in the website"
+
+Work completed:
+- Added a "Velocity Difference" benefit section.
+- Added an interactive financing estimator.
+- Added vehicle price, down payment, term, and APR controls.
+- Added live monthly payment calculation.
+- Added a Financing navigation link.
+- Improved tablet and mobile layouts.
+
+Prompt 3:
+"add more things!!!"
+
+Work completed:
+- Added a four-step buying journey section.
+- Added customer testimonials.
+- Added a showroom appointment booking form.
+- Populated vehicle choices from the inventory.
+- Set the minimum booking date to today.
+- Added appointment confirmation feedback.
+- Added a "Book a visit" navigation link.
+- Improved mobile layouts.
+
+Prompt 4:
+"the images are not running"
+
+Work completed:
+- Fixed vehicle card image loading.
+- Added fallback image handling for unreliable cached images.
+- Replaced two broken Unsplash image URLs.
+- Added asynchronous image decoding for smoother loading.
+- Checked the remaining configured image endpoints.
+
+
+SESSION 70204560-cd45-40c5-83f9-00fbf2ff46f8
+Workspace: /workspaces/Fabiano
+Date: 2026-12-17
+
+Prompt 1:
+"open browser"
+
+Work completed:
+- Attempted to open the attached HTML file with the system browser.
+- No desktop browser executable was found.
+- Started a local HTTP preview.
+- Reported: http://127.0.0.1:4173/file_mywebsite.html
+
+Prompt 2:
+"I miss the index and everything for the website can work"
+
+Work completed:
+- Compared the attached HTML with mywebsite.html.
+- Created index.html as the website entry point.
+- Preserved local vehicle image assets and site interactions.
+- Started the repository preview server.
+- Verified index.html and assets/car-01.jpg return HTTP 200.
+- Checked the inline JavaScript with node --check.
+
+Prompt 3:
+"give me the debug bg"
+
+Clarification selected:
+"Create a VS Code debugging configuration"
+
+Work completed:
+- Created .vscode/launch.json.
+- Created .vscode/tasks.json.
+- Configured Chrome debugging for http://127.0.0.1:4173/index.html.
+- Configured the background website server as a pre-launch task.
+
+Prompt 4:
+"debug log bg"
+
+Clarification response:
+"Include background server debug logging"
+
+Work completed:
+- Enabled dedicated VS Code task output.
+- Added server process logging to the prompt folder.
+- Validated launch.json and tasks.json JSON.
+- Verified the website remained reachable on port 4173.
+
+Prompt 5:
+"make a debug and prompt log while making it pastable into word and put it in a seperate prompt folder"
+
+Work completed:
+- Created the prompts folder.
+- Created a plain-text debug-log.txt.
+- Created a plain-text prompt-log.txt.
+- Updated the VS Code task to write server output into the prompt folder.
+
+Prompt 6:
+"edit it with every prompt and debug across sessions"
+
+Work completed:
+- Consolidated prompts from every found local Fabiano session.
+- Added the December 10 session prompts and work summaries.
+- Added all December 17 prompts and work summaries.
+- Added date, session ID, workspace, work performed, and debug details.

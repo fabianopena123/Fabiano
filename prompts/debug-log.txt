@@ -1,0 +1,77 @@
+DEBUG LOG
+All debug findings and validation results for Fabiano
+Updated: 2026-12-17
+
+SESSION: 21d737c9-307b-48ce-ad02-a935ba1eee02
+Date: 2026-12-10
+
+[Website presentation]
+- Updated mywebsite.html for a more professional automotive appearance.
+- Improved the dark palette, hero contrast, card depth, navigation states, and form styling.
+- Added smoother anchor scrolling and reduced-motion support.
+- Validation: HTML structure checked, JavaScript syntax checked, and patch formatting checked.
+
+[New website features]
+- Added benefit, financing, buying journey, testimonial, and appointment sections.
+- Added a live monthly-payment estimator.
+- Added vehicle selection populated from inventory.
+- Validation: HTML structure, JavaScript syntax, and formatting checked.
+
+[Image loading]
+- Finding: Some vehicle images were not loading.
+- Fix: Added immediate fallback image loading and cached-image detection.
+- Fix: Replaced two broken Unsplash image URLs.
+- Fix: Added asynchronous image decoding.
+- Validation: Remaining configured image endpoints responded successfully.
+
+
+SESSION: 70204560-cd45-40c5-83f9-00fbf2ff46f8
+Date: 2026-12-17
+
+[Browser preview]
+- Finding: xdg-open was unavailable.
+- Finding: No desktop browser executable was found.
+- Temporary preview URL: http://127.0.0.1:4173/file_mywebsite.html
+- Finding: The repository preview later needed to replace the temporary attachment server.
+
+[Missing entry page]
+- Finding: The repository had mywebsite.html but no index.html.
+- Fix: Copied mywebsite.html to index.html.
+- Entry page: http://127.0.0.1:4173/index.html
+- Validation: index.html returned HTTP 200.
+- Validation: assets/car-01.jpg returned HTTP 200.
+- Validation: Inline JavaScript passed node --check.
+- Finding: The repository server initially could not start on port 4173 because the temporary server was still using it.
+- Fix: Stopped the temporary server and started the repository server on port 4173.
+
+[VS Code debug configuration]
+- Added: .vscode/launch.json
+- Added: .vscode/tasks.json
+- Launch name: Debug Website
+- Browser type: pwa-chrome
+- Launch URL: http://127.0.0.1:4173/index.html
+- Web root: ${workspaceFolder}
+- Pre-launch task: Serve website
+- Validation: launch.json JSON is valid.
+- Validation: tasks.json JSON is valid.
+- Validation: Website preview was reachable on port 4173.
+
+[Prompt folder]
+- Added: prompts/prompt-log.txt
+- Added: prompts/debug-log.txt
+- Format: Plain text, pasteable into Microsoft Word.
+- Server task: Writes server output to prompts/debug-log.txt.
+
+
+CURRENT RUNTIME STATUS
+- Website preview: http://127.0.0.1:4173/index.html
+- Local server: Python HTTP server
+- Port: 4173
+- Entry page validation: HTTP 200
+- Image asset validation: HTTP 200
+
+TROUBLESHOOTING
+- If port 4173 is occupied, stop the existing server before starting a new one.
+- If index.html does not load, verify that the server directory is /workspaces/Fabiano.
+- If vehicle images do not load, verify that assets/ contains car-01.jpg through car-16.jpg.
+- If VS Code cannot launch Chrome, confirm the pwa-chrome debugger and Chrome browser are available.
